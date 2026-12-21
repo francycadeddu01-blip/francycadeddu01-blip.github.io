@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.francycadeddu01_blip.twa",
+    "sha256_cert_fingerprints": ["33:C3:A9:3F:9A:DB:F7:C8:83:72:89:E1:4C:03:29:10:A0:48:A9:83:EC:B7:14:06:2C:92:CB:A6:DD:D1:56:65"]
+  }
+}]
